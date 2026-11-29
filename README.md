@@ -2302,3 +2302,11 @@ mkdir -p build && javac -d build 30-graphs/AdjacencyList.java
 java -cp build AdjacencyList
 ```
 Enter vertex and edge counts, then endpoint pairs. Vertices are numbered from 0.
+
+### Breadth-first search
+[BreadthFirstSearch.java](30-graphs/BreadthFirstSearch.java) explores an undirected graph level by level from a chosen start vertex using a queue. Unreachable vertices are omitted.
+```sh
+mkdir -p build && javac -d build 30-graphs/BreadthFirstSearch.java
+java -cp build BreadthFirstSearch
+```
+Enter vertex/edge counts, edge pairs, then a valid start vertex. Vertices are numbered from 0.
