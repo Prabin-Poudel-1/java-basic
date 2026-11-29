@@ -2294,3 +2294,11 @@ mkdir -p build && javac -d build 30-graphs/AdjacencyMatrix.java
 java -cp build AdjacencyMatrix
 ```
 Enter vertex and edge counts, then endpoint pairs. Vertices are numbered from 0.
+
+### Adjacency list
+[AdjacencyList.java](30-graphs/AdjacencyList.java) stores each vertex's neighbors in a list for an undirected graph.
+```sh
+mkdir -p build && javac -d build 30-graphs/AdjacencyList.java
+java -cp build AdjacencyList
+```
+Enter vertex and edge counts, then endpoint pairs. Vertices are numbered from 0.
