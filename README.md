@@ -2318,3 +2318,12 @@ mkdir -p build && javac -d build 30-graphs/DepthFirstSearch.java
 java -cp build DepthFirstSearch
 ```
 Enter vertex/edge counts, endpoint pairs, and a valid start vertex (vertices are numbered from 0).
+
+## Multithreading
+
+### Create a thread
+[CreateThread.java](33-multithreading/CreateThread.java) starts a worker thread, waits for it to finish with `join`, then exits the main thread.
+```sh
+mkdir -p build && javac -d build 33-multithreading/CreateThread.java
+java -cp build CreateThread
+```
