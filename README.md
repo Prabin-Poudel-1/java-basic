@@ -2327,3 +2327,10 @@ Enter vertex/edge counts, endpoint pairs, and a valid start vertex (vertices are
 mkdir -p build && javac -d build 33-multithreading/CreateThread.java
 java -cp build CreateThread
 ```
+
+### Multiple threads
+[MultipleThreads.java](33-multithreading/MultipleThreads.java) starts three worker threads and joins each one before the main thread finishes. Worker output order may vary.
+```sh
+mkdir -p build && javac -d build 33-multithreading/MultipleThreads.java
+java -cp build MultipleThreads
+```
