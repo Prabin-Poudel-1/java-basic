@@ -2334,3 +2334,11 @@ java -cp build CreateThread
 mkdir -p build && javac -d build 33-multithreading/MultipleThreads.java
 java -cp build MultipleThreads
 ```
+
+### Thread synchronization
+[ThreadSynchronization.java](33-multithreading/ThreadSynchronization.java) uses a synchronized method to protect a shared counter while four threads increment it.
+```sh
+mkdir -p build && javac -d build 33-multithreading/ThreadSynchronization.java
+java -cp build ThreadSynchronization
+```
+The expected final counter is 40000.
