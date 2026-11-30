@@ -1,0 +1,5 @@
+import java.util.ArrayList;import java.util.Scanner;
+public class DepthFirstSearch {
+ static void dfs(int v,ArrayList<ArrayList<Integer>> g,boolean[] seen){seen[v]=true;System.out.print(v+" ");for(int next:g.get(v))if(!seen[next])dfs(next,g,seen);}
+ public static void main(String[] args){Scanner in=new Scanner(System.in);System.out.print("Vertices (1-100): ");int n=in.nextInt();if(n<1||n>100){System.out.println("Invalid vertex count.");return;}ArrayList<ArrayList<Integer>>g=new ArrayList<>();for(int i=0;i<n;i++)g.add(new ArrayList<>());System.out.print("Edges (0-10000): ");int m=in.nextInt();if(m<0||m>10000){System.out.println("Invalid edge count.");return;}System.out.println("Enter undirected edge pairs:");for(int i=0;i<m;i++){int a=in.nextInt(),b=in.nextInt();if(a<0||a>=n||b<0||b>=n){System.out.println("Invalid endpoint.");return;}g.get(a).add(b);g.get(b).add(a);}System.out.print("Start vertex: ");int start=in.nextInt();if(start<0||start>=n){System.out.println("Invalid start vertex.");return;}System.out.print("DFS order: ");dfs(start,g,new boolean[n]);System.out.println();}
+}

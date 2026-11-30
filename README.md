@@ -2310,3 +2310,11 @@ mkdir -p build && javac -d build 30-graphs/BreadthFirstSearch.java
 java -cp build BreadthFirstSearch
 ```
 Enter vertex/edge counts, edge pairs, then a valid start vertex. Vertices are numbered from 0.
+
+### Depth-first search
+[DepthFirstSearch.java](30-graphs/DepthFirstSearch.java) recursively explores an undirected graph from a start vertex; unreachable vertices are omitted.
+```sh
+mkdir -p build && javac -d build 30-graphs/DepthFirstSearch.java
+java -cp build DepthFirstSearch
+```
+Enter vertex/edge counts, endpoint pairs, and a valid start vertex (vertices are numbered from 0).
