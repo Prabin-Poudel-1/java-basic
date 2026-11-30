@@ -2342,3 +2342,11 @@ mkdir -p build && javac -d build 33-multithreading/ThreadSynchronization.java
 java -cp build ThreadSynchronization
 ```
 The expected final counter is 40000.
+
+### Producer-consumer
+[ProducerConsumer.java](33-multithreading/ProducerConsumer.java) demonstrates one producer and one consumer sharing a bounded queue. `wait` and `notifyAll` coordinate access; output ordering can vary.
+```sh
+mkdir -p build && javac -d build 33-multithreading/ProducerConsumer.java
+java -cp build ProducerConsumer
+```
+The producer sends five values followed by a stop marker.
