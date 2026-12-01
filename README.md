@@ -2360,3 +2360,11 @@ mkdir -p build && javac -d build 36-projects/StudentManagementSystem.java
 java -cp build StudentManagementSystem
 ```
 Records are kept only while the program runs.
+
+### Library management system
+[LibraryManagementSystem.java](36-projects/LibraryManagementSystem.java) keeps an in-memory list of books and lets you add, view, borrow, and return them by ID.
+```sh
+mkdir -p build && javac -d build 36-projects/LibraryManagementSystem.java
+java -cp build LibraryManagementSystem
+```
+Book data lasts for the current run only.
