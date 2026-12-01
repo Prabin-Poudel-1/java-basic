@@ -1,0 +1,4 @@
+import java.util.Scanner;
+public class BankManagementSystem {
+ public static void main(String[]args){Scanner in=new Scanner(System.in);double balance=0;while(true){System.out.print("\n1 Deposit 2 Withdraw 3 Balance 0 Exit\nChoice: ");if(!in.hasNextInt())break;int c=in.nextInt();if(c==0)break;if(c==1||c==2){System.out.print("Amount: ");if(!in.hasNextDouble())break;double amount=in.nextDouble();if(amount<=0){System.out.println("Amount must be positive.");continue;}if(c==1){balance+=amount;System.out.println("Deposited.");}else if(amount>balance)System.out.println("Insufficient balance.");else{balance-=amount;System.out.println("Withdrawn.");}}else if(c==3)System.out.printf("Balance: %.2f%n",balance);else System.out.println("Choose a listed option.");}System.out.printf("Final balance: %.2f%n",balance);}
+}

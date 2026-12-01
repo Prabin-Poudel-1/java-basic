@@ -2368,3 +2368,10 @@ mkdir -p build && javac -d build 36-projects/LibraryManagementSystem.java
 java -cp build LibraryManagementSystem
 ```
 Book data lasts for the current run only.
+
+### Bank management system
+[BankManagementSystem.java](36-projects/BankManagementSystem.java) simulates one in-memory bank account with deposit, withdrawal, and balance options. It rejects nonpositive amounts and prevents overdrafts.
+```sh
+mkdir -p build && javac -d build 36-projects/BankManagementSystem.java
+java -cp build BankManagementSystem
+```
