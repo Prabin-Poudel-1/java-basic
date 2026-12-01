@@ -2375,3 +2375,11 @@ Book data lasts for the current run only.
 mkdir -p build && javac -d build 36-projects/BankManagementSystem.java
 java -cp build BankManagementSystem
 ```
+
+### Employee management system
+[EmployeeManagementSystem.java](36-projects/EmployeeManagementSystem.java) keeps employee names and salaries in memory and provides add, list, search, and delete operations by automatically assigned ID.
+```sh
+mkdir -p build && javac -d build 36-projects/EmployeeManagementSystem.java
+java -cp build EmployeeManagementSystem
+```
+Salary must be zero or greater; records last for the current run only.
