@@ -2350,3 +2350,13 @@ mkdir -p build && javac -d build 33-multithreading/ProducerConsumer.java
 java -cp build ProducerConsumer
 ```
 The producer sends five values followed by a stop marker.
+
+## Small projects
+
+### Student management system
+[StudentManagementSystem.java](36-projects/StudentManagementSystem.java) is a menu-driven in-memory program to add, list, search, and delete student records. IDs are assigned automatically; marks must be from 0 to 100.
+```sh
+mkdir -p build && javac -d build 36-projects/StudentManagementSystem.java
+java -cp build StudentManagementSystem
+```
+Records are kept only while the program runs.
