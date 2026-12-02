@@ -2399,3 +2399,11 @@ mkdir -p build && javac -d build 36-projects/InventoryManagementSystem.java
 java -cp build InventoryManagementSystem
 ```
 Quantities must be zero or greater; data lasts for the current run only.
+
+### Quiz application
+[QuizApplication.java](36-projects/QuizApplication.java) asks three multiple-choice questions and reports the score.
+```sh
+mkdir -p build && javac -d build 36-projects/QuizApplication.java
+java -cp build QuizApplication
+```
+Enter one answer number (1–3) for each question.
