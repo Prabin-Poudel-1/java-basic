@@ -2391,3 +2391,11 @@ mkdir -p build && javac -d build 36-projects/HospitalManagementSystem.java
 java -cp build HospitalManagementSystem
 ```
 Records last for the current run only; this example is for programming practice, not clinical use.
+
+### Inventory management system
+[InventoryManagementSystem.java](36-projects/InventoryManagementSystem.java) stores item names and quantities in memory and supports adding, listing, and finding items by ID.
+```sh
+mkdir -p build && javac -d build 36-projects/InventoryManagementSystem.java
+java -cp build InventoryManagementSystem
+```
+Quantities must be zero or greater; data lasts for the current run only.
