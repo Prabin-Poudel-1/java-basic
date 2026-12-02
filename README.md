@@ -2383,3 +2383,11 @@ mkdir -p build && javac -d build 36-projects/EmployeeManagementSystem.java
 java -cp build EmployeeManagementSystem
 ```
 Salary must be zero or greater; records last for the current run only.
+
+### Hospital management system
+[HospitalManagementSystem.java](36-projects/HospitalManagementSystem.java) stores patient names and conditions in memory and lets you register, list, and search records by ID.
+```sh
+mkdir -p build && javac -d build 36-projects/HospitalManagementSystem.java
+java -cp build HospitalManagementSystem
+```
+Records last for the current run only; this example is for programming practice, not clinical use.
