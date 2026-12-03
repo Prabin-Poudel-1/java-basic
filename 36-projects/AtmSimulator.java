@@ -1,0 +1,4 @@
+import java.util.Scanner;
+public class AtmSimulator {
+ public static void main(String[]args){Scanner in=new Scanner(System.in);double balance=1000;while(true){System.out.print("\n1 Balance 2 Deposit 3 Withdraw 0 Exit\nChoice: ");if(!in.hasNextInt())break;int c=in.nextInt();if(c==0)break;if(c==1)System.out.printf("Balance: %.2f%n",balance);else if(c==2||c==3){System.out.print("Amount: ");if(!in.hasNextDouble())break;double amount=in.nextDouble();if(amount<=0)System.out.println("Amount must be positive.");else if(c==2){balance+=amount;System.out.println("Deposit complete.");}else if(amount>balance)System.out.println("Insufficient funds.");else{balance-=amount;System.out.println("Withdrawal complete.");}}else System.out.println("Choose a listed option.");}System.out.printf("Final balance: %.2f%n",balance);}
+}

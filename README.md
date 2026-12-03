@@ -2407,3 +2407,11 @@ mkdir -p build && javac -d build 36-projects/QuizApplication.java
 java -cp build QuizApplication
 ```
 Enter one answer number (1–3) for each question.
+
+### ATM simulator
+[AtmSimulator.java](36-projects/AtmSimulator.java) simulates balance checks, deposits, and withdrawals for an in-memory account starting with 1000.
+```sh
+mkdir -p build && javac -d build 36-projects/AtmSimulator.java
+java -cp build AtmSimulator
+```
+Nonpositive transactions and withdrawals beyond the balance are rejected.
