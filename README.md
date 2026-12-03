@@ -2415,3 +2415,11 @@ mkdir -p build && javac -d build 36-projects/AtmSimulator.java
 java -cp build AtmSimulator
 ```
 Nonpositive transactions and withdrawals beyond the balance are rejected.
+
+### Contact management system
+[ContactManagementSystem.java](36-projects/ContactManagementSystem.java) stores contacts in memory and supports adding, listing, and case-insensitive name search.
+```sh
+mkdir -p build && javac -d build 36-projects/ContactManagementSystem.java
+java -cp build ContactManagementSystem
+```
+Contacts last for the current run only.
