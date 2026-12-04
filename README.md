@@ -2431,3 +2431,14 @@ mkdir -p build && javac -d build 36-projects/TicTacToe.java
 java -cp build TicTacToe
 ```
 Players take turns choosing an empty square numbered 1 through 9.
+
+## Java-specific programs
+
+### Package creation
+[PackageExample.java](31-java-specific/packages/PackageExample.java) demonstrates declaring and running a class in the `packages` package.
+```sh
+mkdir -p build
+javac -d build 31-java-specific/packages/PackageExample.java
+java -cp build packages.PackageExample
+```
+Enter a non-empty name at the prompt.
