@@ -2442,3 +2442,11 @@ javac -d build 31-java-specific/packages/PackageExample.java
 java -cp build packages.PackageExample
 ```
 Enter a non-empty name at the prompt.
+
+### Interface implementation
+[InterfaceExample.java](31-java-specific/InterfaceExample.java) defines a `Shape` interface and implements it in `Circle` and `Rectangle` classes.
+```sh
+mkdir -p build && javac -d build 31-java-specific/InterfaceExample.java
+java -cp build InterfaceExample
+```
+The program prints the area of one circle and one rectangle.
